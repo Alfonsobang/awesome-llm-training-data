@@ -245,6 +245,7 @@ LLM 的行为不仅由模型结构决定，也强烈受数据决策影响。数�
 - [Cleanlab](https://github.com/cleanlab/cleanlab) - Tag: [tool] - 可用于发现疑似标签错误，并帮助优先安排标注复核。
 - [NLTK Agreement](https://www.nltk.org/api/nltk.metrics.agreement.html) - Tag: [tool] - NLTK 中用于计算标注者一致性指标的模块。
 - [scikit-learn Cohen Kappa](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.cohen_kappa_score.html) - Tag: [tool] - Cohen's kappa 的参考实现，常用于双人标注一致性评估。
+- [Inter-Annotator Agreement Calculator](https://groundsetdata.com/tools/inter-annotator-agreement-calculator) - Tag: [tool] - 免费的浏览器计算器，用于计算两名标注者之间的百分比一致性和 Cohen's kappa，可输入 2x2 混淆矩阵或粘贴标签对；输入的数据保留在浏览器中。
 - [statsmodels Fleiss Kappa](https://www.statsmodels.org/stable/generated/statsmodels.stats.inter_rater.fleiss_kappa.html) - Tag: [tool] - Fleiss' kappa 的实现，适用于多标注者一致性评估。
 - [fast-krippendorff](https://github.com/pln-fing-udelar/fast-krippendorff) - Tag: [tool] - Krippendorff's alpha 的高性能实现，用于衡量标注可靠性。
 
