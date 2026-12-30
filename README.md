@@ -249,7 +249,7 @@ The repository also runs a lightweight [resource audit](tools/audit_resources.py
 - [Cleanlab](https://github.com/cleanlab/cleanlab) - Tag: [tool] - Useful for surfacing likely label errors and prioritizing review work in annotated datasets.
 - [NLTK Agreement](https://www.nltk.org/api/nltk.metrics.agreement.html) - Tag: [tool] - NLTK module for calculating inter-annotator agreement measures.
 - [scikit-learn Cohen Kappa](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.cohen_kappa_score.html) - Tag: [tool] - Reference implementation for Cohen's kappa, a common pairwise agreement metric.
-- [Inter-Annotator Agreement Calculator](https://groundsetdata.com/tools/inter-annotator-agreement-calculator) - Tag: [tool] - Free browser calculator for percent agreement and Cohen's kappa between two annotators, from a 2x2 confusion matrix or pasted label pairs; inputs stay in the browser.
+- [Inter-Annotator Agreement Calculator](https://groundsetdata.com/tools/inter-annotator-agreement-calculator) - Tag: [tool] - Browser calculator for percent agreement and Cohen's kappa (two raters), Fleiss' kappa (three or more raters), and Krippendorff's alpha (nominal, ordinal and interval data, including missing ratings), with CSV/TSV loading, result download and share links; runs in the browser and sends or stores nothing.
 - [statsmodels Fleiss Kappa](https://www.statsmodels.org/stable/generated/statsmodels.stats.inter_rater.fleiss_kappa.html) - Tag: [tool] - Implementation of Fleiss' kappa for agreement across multiple annotators.
 - [fast-krippendorff](https://github.com/pln-fing-udelar/fast-krippendorff) - Tag: [tool] - Fast implementation of Krippendorff's alpha for measuring annotation reliability.
 
